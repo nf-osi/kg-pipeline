@@ -59,13 +59,13 @@ profiles:
         concrete_type: TableEntity
         note: Cell line details (origin, organ, tissue, manifestation, resistance,
           genetic disorder)
-        source_version: 66
+        source_version: 70
       donors:
         synapse_id: syn26486829
         concrete_type: TableEntity
         note: Donor demographics (species, race, sex, age, parent/transplantation
           donor links)
-        source_version: 37
+        source_version: 47
       antibodies:
         synapse_id: syn26486811
         concrete_type: TableEntity
@@ -137,7 +137,7 @@ profiles:
         concrete_type: TableEntity
         note: Patient derived model details (PDX, model system type, tumor type, molecular
           characterization, donor link, etc.)
-        source_version: 26
+        source_version: 38
       organoid_protocols:
         synapse_id: syn73709227
         concrete_type: TableEntity
